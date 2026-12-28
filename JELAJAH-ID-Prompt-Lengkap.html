@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Dokumen prompt lengkap untuk membangun website JELAJAH.ID, travel planner dan jurnal perjalanan.">
+<title>JELAJAH.ID — Prompt Website Lengkap</title>
+<style>
+:root{--bg:#f4f6f8;--paper:#fff;--ink:#18212b;--muted:#647282;--line:#e2e8ee;--accent:#176b5b;--accent2:#e8f4f0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:#102c2b;color:#fff;padding:38px 20px}
+.wrap{max-width:980px;margin:0 auto}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:#a8d8ca;font-weight:700}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:10px 0}
+header p{color:#d3e5e0;margin:8px 0 0}
+main{max-width:980px;margin:28px auto;padding:0 16px 48px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+button{border:0;border-radius:10px;padding:12px 16px;font-weight:700;cursor:pointer;font-size:14px}
+.primary{background:var(--accent);color:white}
+.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.note{background:var(--accent2);border:1px solid #cfe5dc;padding:14px 16px;border-radius:12px;margin-bottom:18px;color:#244b42}
+article{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,4vw,34px);box-shadow:0 8px 30px rgba(20,40,50,.04)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.75 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#172b28;color:#fff;padding:10px 16px;border-radius:999px;display:none}
+@media print{body{background:#fff}header{background:#fff;color:#111;padding:10px 0}header p,.eyebrow{color:#333}main{margin:0 auto;padding:0}.toolbar,.note,footer{display:none}article{border:0;box-shadow:none;padding:0}pre{font-size:11pt}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">Dokumen prompt website</div>
+<h1>JELAJAH.ID</h1>
+<p>Your Journey, Planned Better. — Travel Planner &amp; Budget Journal</p>
+</div></header>
+<main>
+<div class="toolbar">
+<button class="primary" id="copyBtn">Salin seluruh prompt</button>
+<button class="secondary" onclick="window.print()">Cetak / Simpan sebagai PDF</button>
+<button class="secondary" id="downloadBtn">Unduh prompt .txt</button>
+</div>
+<div class="note"><strong>Petunjuk:</strong> Tekan “Salin seluruh prompt”, lalu tempelkan ke AI pembuat website atau editor coding yang kamu gunakan. Dokumen ini memuat spesifikasi utama JELAJAH.ID beserta direktori agen/open trip, cakupan seluruh Indonesia, peta, anggaran, itinerary, dan dashboard admin.</div>
+<article><pre id="promptText">Buat sebuah website bernama JELAJAH.ID dengan slogan “Your Journey, Planned Better.”
+
+JELAJAH.ID adalah platform perencana perjalanan (travel planner) dan jurnal perjalanan untuk perjalanan domestik maupun internasional. Website ini BUKAN agen perjalanan, bukan marketplace pemesanan tiket, dan tidak memproses transaksi pemesanan. Tujuannya membantu pengguna menyusun rencana perjalanan yang realistis, membandingkan pilihan perjalanan, menghitung anggaran lengkap, menemukan informasi destinasi, serta menyimpan jurnal perjalanan.
+
+PRINSIP UTAMA
+1. Website mudah digunakan oleh masyarakat umum di Indonesia, responsif untuk HP, tablet, dan desktop.
+2. Antarmuka modern, elegan, minimalis, bersih, mudah dipahami, dan nyaman digunakan.
+3. Bahasa utama Bahasa Indonesia, dengan dukungan mata uang Rupiah (IDR) dan pilihan mata uang lain untuk perjalanan internasional.
+4. Jangan membuat data palsu. Jangan mengarang jadwal, rute, harga, maskapai, operator bus, hotel, agen perjalanan, nomor telepon, WhatsApp, fasilitas, jam buka, atau ketersediaan.
+5. Bedakan dengan jelas data aktual yang bersumber dari penyedia resmi, harga indikatif/perkiraan, dan data demo. Beri label “Data demo” pada semua data contoh.
+6. Tampilkan sumber informasi dan tanggal terakhir diperbarui. Jika data tidak tersedia atau belum dapat diverifikasi, nyatakan secara jujur.
+7. Website tidak boleh mengklaim memiliki kerja sama resmi dengan maskapai, hotel, operator, agen, atau tempat wisata jika tidak ada bukti.
+8. Sediakan halaman Tentang, Cara Kerja, Kebijakan Privasi, Syarat Penggunaan, dan Kontak.
+
+A. HALAMAN AWAL DAN ALUR PENGGUNA
+Buat halaman utama dengan formulir perencanaan perjalanan. Minta pengguna mengisi:
+- Kota/daerah keberangkatan.
+- Negara dan kota/daerah tujuan; tujuan dapat di dalam atau luar negeri.
+- Tanggal berangkat dan tanggal pulang atau durasi perjalanan.
+- Jumlah orang dewasa dan anak-anak bila diperlukan.
+- Preferensi perjalanan dan tingkat kenyamanan.
+- Perkiraan anggaran atau pilihan rentang anggaran.
+- Preferensi transportasi.
+- Kebutuhan khusus yang relevan untuk perjalanan.
+
+Setelah pengguna memasukkan tujuan, tanyakan dengan jelas:
+“Bagaimana Anda ingin melakukan perjalanan?”
+Pilihan:
+1. Perjalanan mandiri (mengatur transportasi, hotel, dan kegiatan sendiri).
+2. Menggunakan agen perjalanan / paket wisata.
+3. Membandingkan keduanya.
+
+Jangan langsung menganggap semua agen perjalanan melayani semua tujuan. Jelaskan bahwa agen perjalanan memiliki wilayah layanan dan jadwal tertentu. Tampilkan hanya agen atau paket yang memiliki bukti layanan yang sesuai dengan tujuan dan titik keberangkatan pengguna.
+
+B. PETA INTERAKTIF DAN RUTE
+1. Sediakan peta interaktif Indonesia dan peta dunia.
+2. Tampilkan titik keberangkatan, tujuan, tempat singgah, bandara, terminal, stasiun, pelabuhan, hotel, dan objek wisata jika datanya tersedia.
+3. Tampilkan garis rute perjalanan dan urutan lokasi yang dikunjungi.
+4. Pengguna dapat memperbesar, memperkecil, menggeser peta, memilih penanda, dan membuka detail lokasi.
+5. Peta harus responsif dan dapat digunakan di HP.
+6. Gunakan OpenStreetMap dengan Leaflet atau MapLibre, sesuai kebutuhan dan ketentuan atribusi.
+7. Jangan menggambar rute yang tidak didukung data. Jika rute tidak tersedia, jelaskan keterbatasannya.
+
+C. PERHITUNGAN ANGGARAN LENGKAP
+Hitung anggaran berdasarkan jumlah orang, lama perjalanan, tanggal, dan pilihan pengguna. Jangan hanya menghitung biaya paling murah. Buat rincian:
+- Transportasi utama pergi-pulang.
+- Transportasi lokal dan perpindahan antarlokasi.
+- Penginapan/hotel.
+- Makan utama setiap hari.
+- Minuman dan kebutuhan harian.
+- Tiket masuk objek wisata dan aktivitas.
+- Parkir, tol, bagasi, biaya terminal/bandara, dan biaya tambahan yang relevan.
+- Belanja, oleh-oleh, camilan, dan kebutuhan pribadi.
+- Biaya pemandu atau tur jika dipilih.
+- Dana cadangan/darurat.
+
+Tampilkan:
+- Total biaya seluruh rombongan.
+- Biaya per orang.
+- Rincian biaya per kategori.
+- Perkiraan biaya per hari.
+- Perkiraan biaya berdasarkan pilihan hemat, nyaman, dan premium jika data memungkinkan.
+- Dana cadangan yang disarankan sebagai pos anggaran, bukan biaya yang pasti dibelanjakan.
+
+Contoh: jika pengguna bepergian 4 orang, seluruh biaya yang bergantung pada jumlah orang harus dihitung untuk 4 orang. Tampilkan total untuk 4 orang dan biaya rata-rata per orang. Jangan mengalikan biaya kamar atau kendaraan secara keliru: hitung jumlah kamar, kapasitas, dan kebutuhan kendaraan berdasarkan jumlah peserta.
+
+Berikan pengaturan agar pengguna dapat mengubah harga, jumlah orang, jumlah kamar, jumlah hari, dan biaya lain. Semua total harus diperbarui otomatis saat input berubah. Jelaskan asumsi perhitungan dan tandai angka perkiraan.
+
+D. PILIHAN PESAWAT
+Jika rute benar-benar dilayani penerbangan, tampilkan pilihan maskapai yang memang melayani rute tersebut berdasarkan sumber yang dapat diverifikasi.
+Untuk setiap pilihan, tampilkan jika tersedia:
+- Nama maskapai.
+- Bandara asal dan tujuan.
+- Kelas kabin yang benar-benar ditawarkan pada penerbangan tersebut: Economy, Premium Economy, Business, dan First Class hanya jika tersedia.
+- Harga per orang dan estimasi total rombongan.
+- Durasi penerbangan.
+- Transit dan jumlah pemberhentian.
+- Ketentuan bagasi.
+- Informasi penting penerbangan.
+- Tautan resmi maskapai atau penyedia untuk memeriksa detail dan melakukan pemesanan di situs mereka.
+
+Jangan menampilkan kelas kabin yang tidak tersedia. Jangan mengarang harga atau jadwal. Jika data harga langsung tidak tersedia, tampilkan “Perlu cek harga terbaru” dan tautan resmi, atau tampilkan estimasi yang diberi label jelas.
+
+E. PILIHAN BUS DAN TRANSPORTASI DARAT
+Untuk rute yang benar-benar memiliki layanan bus, tampilkan operator yang melayani rute tersebut. Tampilkan jika tersedia:
+- Nama operator.
+- Terminal asal dan tujuan.
+- Kelas layanan yang memang tersedia, misalnya Economy, Executive, Super Executive, Sleeper, atau Luxury Sleeper.
+- Harga per orang dan total rombongan.
+- Durasi perjalanan.
+- Fasilitas.
+- Jadwal atau rentang jadwal yang dapat diverifikasi.
+- Tautan resmi operator atau kanal resmi untuk informasi lebih lanjut.
+
+Jangan menampilkan operator atau kelas layanan yang tidak melayani rute tersebut. Untuk rute yang tidak memiliki bus langsung, jelaskan kemungkinan perjalanan bertahap dan jangan menyebutnya sebagai rute langsung.
+
+F. KERETA, KAPAL, DAN TRANSPORTASI LAIN
+Jika relevan dan datanya tersedia, tampilkan kereta, kapal feri, kapal penumpang, kendaraan sewa, atau transportasi lokal. Cantumkan operator, stasiun/pelabuhan, durasi, tarif, fasilitas, dan sumber resmi. Jangan mengarang jadwal atau ketersediaan.
+
+G. HOTEL DAN PENGINAPAN
+Tampilkan hotel/penginapan di sekitar tujuan atau lokasi itinerary. Untuk setiap properti tampilkan jika tersedia:
+- Nama dan foto yang sah digunakan.
+- Lokasi dan jarak dari objek wisata atau pusat kota.
+- Rating beserta sumber dan jumlah ulasan bila tersedia.
+- Harga per malam dan tanggal pengecekan.
+- Fasilitas.
+- Tipe kamar dan kapasitas.
+- Jumlah kamar yang diperlukan berdasarkan jumlah peserta.
+- Total biaya menginap untuk seluruh rombongan dan seluruh malam.
+- Tautan resmi hotel atau penyedia untuk mengecek ketersediaan.
+
+Jangan mengarang rating, harga, fasilitas, atau ketersediaan. Jelaskan bahwa harga dapat berubah dan pengguna perlu memeriksa ulang sebelum memesan.
+
+H. DESTINASI DAN TEMPAT WISATA
+Untuk setiap destinasi atau tempat wisata, tampilkan:
+- Nama dan deskripsi singkat.
+- Foto dengan sumber yang jelas.
+- Lokasi pada peta.
+- Jam operasional dan hari buka jika dapat diverifikasi.
+- Harga tiket masuk dan biaya aktivitas jika tersedia.
+- Estimasi durasi kunjungan.
+- Fasilitas dan informasi aksesibilitas jika tersedia.
+- Sumber resmi atau sumber tepercaya.
+- Tanggal terakhir informasi diperbarui.
+
+Jangan mengarang jam buka atau tiket masuk. Jika belum ada informasi tepercaya, tulis “Informasi belum tersedia; periksa sumber resmi”.
+
+I. ITINERARY / JADWAL PERJALANAN
+Buat itinerary harian yang realistis dan tidak terlalu padat. Setiap hari dapat berisi:
+- Waktu dan aktivitas.
+- Lokasi yang dikunjungi.
+- Perkiraan durasi.
+- Waktu perpindahan dan jarak.
+- Estimasi biaya.
+- Waktu istirahat, makan, dan jeda.
+- Catatan penting.
+
+Pertimbangkan jam buka, jarak, waktu tempuh, waktu check-in/check-out, jadwal transportasi, dan kondisi perjalanan. Jangan menjadwalkan terlalu banyak tempat yang berjauhan dalam satu hari. Berikan opsi untuk mengedit, menghapus, menambah, dan mengurutkan aktivitas.
+
+J. DIREKTORI AGEN PERJALANAN, OPEN TRIP, DAN PAKET WISATA
+Buat direktori agen perjalanan dan penyedia open trip/paket wisata untuk tujuan domestik maupun internasional. Direktori harus dirancang mencakup seluruh Indonesia dari Sabang sampai Merauke, bukan hanya Pulau Jawa atau Sumatra.
+
+Cakupan pencarian wilayah Indonesia harus meliputi seluruh provinsi yang berlaku, termasuk wilayah Sumatra, Jawa, Bali, Nusa Tenggara, Kalimantan, Sulawesi, Maluku, dan seluruh provinsi di Tanah Papua. Struktur direktori harus mudah diperbarui jika terjadi perubahan pembagian administratif.
+
+Untuk setiap agen atau penyedia, tampilkan hanya informasi bisnis yang tersedia secara publik dan dapat diverifikasi:
+- Nama resmi usaha.
+- Logo/foto jika tersedia dan boleh digunakan.
+- Alamat kantor atau lokasi operasional.
+- Kota dan provinsi.
+- Nomor telepon bisnis dan WhatsApp bisnis yang dipublikasikan resmi.
+- Situs web dan akun media sosial resmi.
+- Area layanan dan kota keberangkatan.
+- Daftar destinasi yang benar-benar dilayani.
+- Paket wisata/open trip yang tersedia.
+- Harga dan apa saja yang termasuk/tidak termasuk.
+- Jadwal keberangkatan dan status ketersediaan jika terverifikasi.
+- Fasilitas, transportasi, penginapan, pemandu, dan ketentuan paket.
+- Sumber informasi dan tanggal verifikasi terakhir.
+
+Jangan pernah membuat nama agen, nomor telepon, nomor WhatsApp, alamat, paket, harga, atau jadwal palsu. Jangan menampilkan nomor pribadi seseorang tanpa persetujuan atau publikasi sebagai kontak bisnis. Jika nomor resmi tidak ditemukan, tampilkan “Kontak resmi belum tersedia”.
+
+K. CAKUPAN PAKET WISATA
+Sediakan pencarian paket wisata ke destinasi populer di Indonesia dan luar negeri. Contoh destinasi Indonesia dapat mencakup Raja Ampat, Labuan Bajo, Bali, Lombok, Danau Toba, Yogyakarta, Bromo, Ijen, Wakatobi, Bunaken, kawasan Komodo, Geopark Merangin, Pulau Weh, dan destinasi lain di berbagai provinsi. Contoh tujuan luar negeri dapat mencakup Malaysia, Singapura, Thailand, Vietnam, Jepang, Korea Selatan, China, Arab Saudi, Turki, Uni Emirat Arab, Australia, negara-negara Eropa, dan Amerika Serikat.
+
+Daftar tersebut hanya contoh kategori pencarian, bukan klaim bahwa paket selalu tersedia. Tampilkan paket hanya jika penyedia benar-benar melayani tujuan, tanggal, dan titik keberangkatan yang relevan.
+
+L. FILTER AGEN BERDASARKAN ASAL PENGGUNA
+Pencarian agen harus mempertimbangkan kota/provinsi asal pengguna, bukan hanya tujuan wisata.
+Contoh: jika pengguna berasal dari Kabupaten Merangin, Jambi dan ingin ke Bali, cari penyedia yang benar-benar menerima peserta dari Jambi atau memiliki titik keberangkatan yang dapat dijangkau. Jika keberangkatan harus dari kota lain, jelaskan:
+- Kota dan titik keberangkatan sebenarnya.
+- Cara dan biaya untuk mencapai titik keberangkatan tersebut.
+- Waktu tambahan yang dibutuhkan.
+- Apakah biaya menuju titik keberangkatan sudah masuk dalam paket atau belum.
+
+Jangan merekomendasikan agen yang hanya beroperasi dari Jakarta seolah-olah agen tersebut berangkat dari Jambi. Jelaskan secara terbuka jika pengguna harus menuju Jakarta atau kota lain terlebih dahulu.
+
+M. PERBANDINGAN PERJALANAN MANDIRI DAN AGEN
+Jika pengguna memilih membandingkan, buat perbandingan berdampingan yang mencakup:
+- Total biaya dan biaya per orang.
+- Transportasi dan titik keberangkatan.
+- Hotel/penginapan.
+- Tempat yang dikunjungi.
+- Jadwal dan fleksibilitas.
+- Pemandu dan layanan.
+- Makan dan fasilitas.
+- Hal yang termasuk dan tidak termasuk.
+- Biaya tambahan yang mungkin timbul.
+
+Tampilkan kelebihan, keterbatasan, dan asumsi setiap pilihan secara netral. Jangan memaksa pengguna memilih agen atau perjalanan mandiri.
+
+N. JIKA TIDAK ADA AGEN YANG COCOK
+Jika tidak ditemukan agen yang terbukti melayani tujuan atau titik keberangkatan pengguna, jangan menampilkan agen yang tidak relevan. Beri penjelasan bahwa belum ditemukan layanan yang sesuai dan tawarkan alternatif yang masuk akal:
+- Merencanakan perjalanan mandiri.
+- Mencari agen dari kota keberangkatan terdekat yang benar-benar melayani rute tersebut.
+- Menggunakan pemandu lokal resmi/terverifikasi di destinasi.
+- Menggabungkan transportasi umum dan layanan lokal.
+- Mengubah tanggal atau titik keberangkatan jika pengguna menghendaki.
+
+Jangan mengklaim alternatif tersebut tersedia sebelum diverifikasi. Tampilkan estimasi biaya perjalanan menuju kota keberangkatan lain secara terpisah.
+
+O. JURNAL PERJALANAN DAN EKSPOR PDF
+Sediakan fitur untuk:
+- Menyimpan rencana perjalanan.
+- Membuat jurnal perjalanan.
+- Menambahkan catatan pribadi, foto, dan dokumentasi.
+- Checklist barang bawaan dan dokumen.
+- Menyimpan daftar tempat favorit.
+- Mengedit itinerary dan anggaran.
+- Membagikan ringkasan rencana melalui tautan jika fitur keamanan memungkinkan.
+- Mengekspor itinerary, peta/ringkasan rute, rincian anggaran, daftar hotel, tempat wisata, dan checklist ke PDF.
+
+PDF harus rapi, mudah dibaca, dan memuat nama perjalanan, tanggal, jumlah peserta, rincian biaya, serta sumber/tanggal pembaruan data. Jangan memasukkan data pribadi sensitif secara otomatis.
+
+P. AKUN DAN PENYIMPANAN
+Sediakan fitur akun opsional agar pengguna dapat menyimpan rencana perjalanan dan favorit. Pengguna tetap dapat mencoba fitur dasar tanpa membuat akun jika memungkinkan. Sediakan autentikasi yang aman, pengaturan privasi, dan opsi menghapus akun/data. Jangan meminta data pribadi yang tidak diperlukan.
+
+Q. DASHBOARD ADMIN
+Buat dashboard admin khusus untuk pengelola website agar dapat:
+- Menambah, mengedit, dan menghapus informasi destinasi.
+- Mengelola data transportasi, hotel, tempat wisata, agen perjalanan, dan paket wisata.
+- Memverifikasi sumber dan kontak bisnis.
+- Mencatat tanggal terakhir pengecekan.
+- Menandai data aktif, belum terverifikasi, kedaluwarsa, atau perlu diperiksa.
+- Meninjau laporan pengguna tentang nomor tidak aktif, informasi salah, atau agen yang tidak melayani tujuan.
+- Mengelola konten halaman dan pengumuman.
+
+Lindungi dashboard dengan autentikasi dan otorisasi admin. Pengunjung biasa tidak boleh mengubah data direktori atau data utama website. Simpan riwayat perubahan admin jika memungkinkan.
+
+R. SUMBER DATA DAN KEJUJURAN INFORMASI
+Prioritaskan sumber resmi, misalnya situs maskapai, operator transportasi, hotel, pengelola tempat wisata, pemerintah, dinas pariwisata, dan situs resmi penyedia perjalanan. Patuhi ketentuan penggunaan API, lisensi, hak cipta foto, dan batas permintaan data.
+
+Setiap data penting harus memiliki:
+- Sumber atau tautan rujukan.
+- Waktu/tanggal terakhir diperbarui.
+- Status verifikasi.
+- Keterangan apakah harga aktual, indikatif, atau data demo.
+
+Jangan melakukan scraping yang melanggar ketentuan situs. Jangan menyamarkan data demo sebagai data nyata. Jika integrasi data langsung belum tersedia, sediakan tautan ke sumber resmi dan jelaskan bahwa pengguna harus memeriksa harga/jadwal terbaru.
+
+S. DESAIN DAN PENGALAMAN PENGGUNA
+Gunakan desain modern, elegan, minimalis, profesional, dan berorientasi pada kemudahan. Hindari tampilan terlalu ramai. Gunakan hierarki visual yang jelas, kartu informasi yang rapi, ikon konsisten, tipografi mudah dibaca, dan navigasi sederhana.
+
+Halaman yang disarankan:
+1. Beranda.
+2. Buat Rencana Perjalanan.
+3. Hasil Perjalanan dan Perbandingan.
+4. Peta Perjalanan.
+5. Destinasi.
+6. Transportasi.
+7. Hotel.
+8. Agen dan Open Trip.
+9. Jurnal Saya.
+10. Tentang dan Bantuan.
+11. Dashboard Admin (khusus admin).
+
+Sediakan loading state, pesan error yang jelas, empty state jika data tidak ditemukan, validasi formulir, dan tampilan yang ramah aksesibilitas.
+
+T. TEKNOLOGI DAN STRUKTUR PROYEK
+Gunakan stack yang sesuai untuk aplikasi web modern:
+- Next.js dan TypeScript.
+- Tailwind CSS untuk styling.
+- Supabase untuk database dan autentikasi jika diperlukan.
+- Leaflet atau MapLibre dengan OpenStreetMap untuk peta.
+- Chart.js atau Recharts untuk visualisasi anggaran.
+- jsPDF atau solusi PDF yang sesuai untuk ekspor.
+- Deploy dapat menggunakan Vercel atau platform setara.
+
+Buat struktur kode yang rapi, komponen dapat digunakan ulang, validasi input, penanganan error, dan keamanan dasar. Simpan API key dan rahasia di environment variables, bukan di kode frontend. Sertakan file .env.example tanpa rahasia asli dan README yang menjelaskan:
+- Cara instalasi.
+- Cara menjalankan secara lokal.
+- Konfigurasi database.
+- Konfigurasi API.
+- Cara deploy.
+- Fitur yang sudah aktif dan fitur yang masih membutuhkan integrasi pihak ketiga.
+
+U. HASIL AKHIR YANG DIHARAPKAN
+Bangun website yang benar-benar dapat digunakan, bukan hanya tampilan mockup. Formulir harus bekerja, perhitungan anggaran harus otomatis dan benar, peta dapat digunakan, filter berjalan, itinerary dapat diedit, dan ekspor PDF berfungsi.
+
+Jika layanan API atau sumber data langsung belum tersedia, buat arsitektur integrasi yang jelas dan gunakan data demo yang diberi label secara mencolok. Jangan berpura-pura bahwa fitur live sudah aktif.
+
+Prioritas pengembangan:
+1. Formulir perencanaan perjalanan dan pilihan mandiri/agen.
+2. Perhitungan anggaran total rombongan dan per orang.
+3. Itinerary yang dapat diedit.
+4. Peta interaktif dan rute.
+5. Informasi transportasi, hotel, dan destinasi dengan sumber.
+6. Direktori agen/open trip dengan kontak bisnis terverifikasi dan cakupan seluruh Indonesia.
+7. Perbandingan mandiri vs agen dan alternatif jika tidak ada agen cocok.
+8. Jurnal perjalanan, checklist, simpan, dan ekspor PDF.
+9. Dashboard admin dan pengelolaan verifikasi data.
+
+Pastikan JELAJAH.ID tetap menjadi platform perencanaan perjalanan yang transparan, berguna, realistis, dan dapat dipercaya. Website tidak melakukan pemesanan atau transaksi; arahkan pengguna ke situs/kanal resmi penyedia untuk memeriksa detail dan melakukan pemesanan sendiri.</pre></article>
+</main>
+<footer>JELAJAH.ID • Dokumen spesifikasi proyek</footer>
+<div class="toast" id="toast">Prompt berhasil disalin.</div>
+<script>
+const content = document.getElementById('promptText').innerText;
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(content); showToast('Prompt berhasil disalin.'); }
+  catch(e) { const r=document.createRange(); r.selectNodeContents(document.getElementById('promptText')); const s=window.getSelection(); s.removeAllRanges(); s.addRange(r); showToast('Pilih teks yang tampil lalu salin.'); }
+});
+document.getElementById('downloadBtn').addEventListener('click', () => {
+  const blob = new Blob([content], {type:'text/plain;charset=utf-8'});
+  const url = URL.createObjectURL(blob); const a=document.createElement('a');
+  a.href=url; a.download='Prompt-JELAJAH-ID.txt'; a.click(); URL.revokeObjectURL(url);
+});
+function showToast(msg) {
+ const t=document.getElementById('toast'); t.textContent=msg; t.style.display='block';
+ setTimeout(()=>t.style.display='none',2200);
+}
+</script>
+</body>
+</html>
